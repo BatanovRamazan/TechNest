@@ -1,0 +1,11 @@
+<resources>
+    <color name="tn_primary">#5B4BDB</color>
+    <color name="tn_primary_dark">#4032B6</color>
+    <color name="tn_secondary">#00A6A6</color>
+    <color name="tn_surface">#F7F7FB</color>
+    <color name="tn_card">#FFFFFF</color>
+    <color name="tn_text">#1C1B1F</color>
+    <color name="tn_muted">#6F6D78</color>
+    <color name="tn_success">#198754</color>
+    <color name="tn_danger">#C62828</color>
+</resources>
